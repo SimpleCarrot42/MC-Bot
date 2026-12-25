@@ -2,9 +2,9 @@
 
 A lightweight Mineflayer Minecraft bot controlled from in-game chat.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Mineflayer](https://img.shields.io/badge/Mineflayer-bot-4B5563?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-202020?style=flat-square&logo=nodedotjs&logoColor=white)
+![Mineflayer](https://img.shields.io/badge/Mineflayer-bot-202020?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 MC-Bot connects to a Minecraft server and listens for chat commands, so you can drive it while playing. It can find ores, follow players, drop loot, guard coordinates, and fight nearby mobs.
 
