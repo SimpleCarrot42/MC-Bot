@@ -1,18 +1,14 @@
-<div align="center">
+# MC-Bot
 
-# 🤖 MC-Bot
+A lightweight Mineflayer Minecraft bot controlled from in-game chat.
 
-**A lightweight Mineflayer Minecraft bot controlled from in-game chat.**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Mineflayer](https://img.shields.io/badge/Mineflayer-bot-4B9CD3?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-
-</div>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Mineflayer](https://img.shields.io/badge/Mineflayer-bot-4B5563?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
 
 MC-Bot connects to a Minecraft server and listens for chat commands, so you can drive it while playing. It can find ores, follow players, drop loot, guard coordinates, and fight nearby mobs.
 
-## 💬 Commands
+## Commands
 
 Send these in chat (any player can trigger them):
 
@@ -26,7 +22,7 @@ Send these in chat (any player can trigger them):
 | `raid all` | Follows you and attacks nearby mobs |
 | `destroy all` | Attacks nearby mobs and digs the block below on a loop |
 
-## 🚀 Setup
+## Setup
 
 1. Install [Node.js](https://nodejs.org/) 18 or newer.
 2. Install the dependencies:
@@ -51,12 +47,12 @@ const bot = mineflayer.createBot({
 node Bot-3.2.1.js
 ```
 
-## 📝 Notes
+## Notes
 
 - The script does not handle Microsoft account authentication, so use a server that accepts the bot's username (for example offline mode or a proxy).
 - `guard`, `raid all`, and `destroy all` start repeating loops that keep running until the bot disconnects.
 - Pathfinding uses `mineflayer-pathfinder`; scaffolding placement is disabled in the default movements.
 
-## 📄 License
+## License
 
 MIT — see [LICENSE](LICENSE).
